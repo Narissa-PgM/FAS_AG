@@ -16,3 +16,6 @@ Publish all files in the same GitHub Pages folder. No external JavaScript or CSS
 ## Visual studio edition
 
 The report-first HTML now includes compact calculated visual marks and selectable service/fund charts with enlargement. All original financial and service inputs remain unchanged. See VISUAL_QA.md for browser verification. The original five-report PDF remains unchanged.
+
+## Application edition
+Compact prior-career evidence above the fold; proposed reporting and local team scope clarified. The 10 published service areas were confirmed against the FAS directory on November 27, 2026. The five report pages and all calculation scripts are unchanged. Private resume and cover letter are intentionally excluded from the website ZIP.
