@@ -19,6 +19,3 @@ The report-first HTML now includes compact calculated visual marks and selectabl
 
 ## Application edition
 Compact prior-career evidence above the fold; proposed reporting and local team scope clarified. The 10 published service areas were confirmed against the FAS directory on November 27, 2026. The five report pages and all calculation scripts are unchanged. Private resume and cover letter are intentionally excluded from the website ZIP.
-
-## Job-description alignment edition
-Five existing workspaces now include compact sample decision/evidence registers, with live local work allocation reconciled to the existing capacity model. No new navigation or report pages. See JD_COVERAGE_QA.md.
